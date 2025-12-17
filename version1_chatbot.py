@@ -13,7 +13,7 @@ def get_response(user_input):
         "bad": "sorry to hear that,please reprase it",
         "whats up":"something can't expressable dude.. Its all about LOVE..",
         "bye":"Bye see you soon..",
-        "help":"I'm didn't have that much knowledge to help you..sorry!"
+        "help":"I didn't have that much knowledge to help you..sorry!"
     }
    for keyword in responses:
         if keyword in user_input:
@@ -32,4 +32,5 @@ def chatbot():
 
         if "bye" in user_input:
             break
+
 chatbot()
